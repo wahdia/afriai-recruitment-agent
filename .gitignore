@@ -1,9 +1,29 @@
+# === Secrets ===
+.env
+
+# === Python ===
 venv/
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+
+# === Données générées ===
 outputs/
 tmp_uploads/
-.env
+
+# === Node / Next.js ===
 node_modules/
+frontend/node_modules/
 .next/
+frontend/.next/
+out/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === IDE ===
+.idea/
+.vscode/
+*.log
